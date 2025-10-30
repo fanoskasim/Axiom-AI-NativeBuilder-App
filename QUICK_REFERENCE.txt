@@ -1,0 +1,34 @@
+╔════════════════════════════════════════════════════════════╗
+║       AXIOM SYMBIOTIC IDE - QUICK REFERENCE CARD           ║
+╚════════════════════════════════════════════════════════════╝
+
+🌐 MAIN URL (Open in Browser):
+https://3001-iuq8ypftvzh4d8sjoal10-ad490db5.sandbox.novita.ai
+
+📍 SERVICE URLS:
+• Frontend: https://3001-iuq8ypftvzh4d8sjoal10-ad490db5.sandbox.novita.ai
+• Backend:  https://3000-iuq8ypftvzh4d8sjoal10-ad490db5.sandbox.novita.ai
+• AI Engine: https://3002-iuq8ypftvzh4d8sjoal10-ad490db5.sandbox.novita.ai
+
+✅ STATUS: All 3 services running, 12/12 tests passed
+
+🤖 AI AGENTS (8 available):
+1. Strategist   - Architecture & Planning
+2. Developer    - Code Implementation  
+3. QA           - Quality Assurance
+4. Security     - Security Analysis
+5. DevOps       - Infrastructure
+6. UI           - User Interface
+7. Debugging    - Troubleshooting
+8. Coordinator  - Orchestration
+
+📖 DOCUMENTATION:
+• QUICK_START_GUIDE.md - Start here
+• MISSION_ACCOMPLISHED.md - Full summary
+• INTEGRATION_TEST_RESULTS.md - Test details
+
+🔧 RESTART SERVICES (if needed):
+cd /home/user/axiom-monorepo/backend && node server-minimal.js &
+cd /home/user/axiom-monorepo/ai-engine && node server-minimal.js &
+
+🎯 READY FOR: UI/UX Testing, Frontend Dev, API Integration

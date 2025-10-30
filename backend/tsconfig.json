@@ -1,0 +1,19 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "types": ["node", "jest"],
+    "skipLibCheck": true,
+    "paths": {
+      "@axiom/shared-layer": ["../shared-layer/dist/index.d.ts"],
+      "@axiom/shared-layer/*": ["../shared-layer/dist/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "src/**/*.test.ts"],
+  "references": [
+    { "path": "../shared-layer" },
+    { "path": "../ai-engine" }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "axiom-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Axiom: Autonomous Application Builder - A next-generation AI-powered software development platform",
+  "workspaces": [
+    "shared-layer",
+    "backend",
+    "frontend",
+    "ai-engine",
+    "tests",
+    "axiom-cli",
+    "axiom-sdk-js"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "build": "npm run build --workspaces --if-present",
+    "build:shared": "npm run build -w shared-layer",
+    "build:backend": "npm run build -w backend",
+    "build:frontend": "npm run build -w frontend",
+    "build:ai-engine": "npm run build -w ai-engine",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:ai-engine": "npm run dev -w ai-engine",
+    "test": "npm run test --workspaces --if-present",
+    "test:e2e": "npm run test -w tests",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "rm -rf node_modules */node_modules */dist */build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "k8s:deploy": "kubectl apply -f infra/k8s/",
+    "k8s:delete": "kubectl delete -f infra/k8s/"
+  },
+  "keywords": [
+    "ai",
+    "autonomous",
+    "code-generation",
+    "developer-tools",
+    "multi-agent",
+    "software-development"
+  ],
+  "author": "Axiom Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

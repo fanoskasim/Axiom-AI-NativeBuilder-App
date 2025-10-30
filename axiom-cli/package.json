@@ -1,0 +1,18 @@
+{
+  "name": "@axiom/cli",
+  "version": "1.0.0",
+  "description": "Command-line interface for Axiom",
+  "bin": {
+    "axiom": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@axiom/shared-layer": "file:../shared-layer"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

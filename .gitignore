@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.log
+
+# Production
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.dev.vars
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build files
+*.tsbuildinfo
+
+# TypeScript compiled files in source directories
+**/*.js
+**/*.d.ts
+**/*.js.map
+**/*.d.ts.map
+!*.config.js
+!*.config.cjs
+
+# Database
+*.db
+*.sqlite
+.wrangler/
+
+# Prisma
+prisma/migrations/
+
+# PM2
+.pm2/
+pids/
+logs/
+
+# Backup files
+*.backup
+*.bak
+*.tar.gz
+*.zip
