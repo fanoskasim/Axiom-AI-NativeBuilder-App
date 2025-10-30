@@ -57,3 +57,6 @@ logs/
 *.bak
 *.tar.gz
 *.zip
+
+# Core dumps
+core
